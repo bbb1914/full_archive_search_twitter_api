@@ -1,0 +1,5 @@
+language: python
+python:
+  - "3.11"
+script:
+  - python -m json.tool Search_Full_Archive_FINAL.ipynb > /dev/null
